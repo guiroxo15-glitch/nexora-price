@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090b12">
+  <title>NEXORA PRICE — Calculadora inteligente</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="topbar">
+    <a class="brand" href="#"><span class="brand-mark">N</span><span>NEXORA<span class="brand-light"> PRICE</span><small>TECNOLOGIA • IA • CRIATIVIDADE</small></span></a>
+    <span class="version">VERSÃO 2.0</span>
+  </header>
+  <main class="container">
+    <section class="hero">
+      <div class="eyebrow"><span class="pulse"></span> PRECIFICAÇÃO INTELIGENTE</div>
+      <h1>Venda com estratégia.<br><span>Lucre com clareza.</span></h1>
+      <p>Descubra seus custos, simule preços e acompanhe seus resultados em um só lugar.</p>
+    </section>
+
+    <section class="panel" aria-labelledby="calc-title">
+      <div class="section-head"><div><div class="eyebrow">01 / CALCULADORA</div><h2 id="calc-title">Calcule seu lucro</h2></div><span class="tag">CÁLCULO EM TEMPO REAL</span></div>
+      <p class="helper">Preencha os campos abaixo. Use apenas os custos que realmente saem do seu bolso.</p>
+      <div class="form-grid">
+        <label>Custo do produto (R$)<input id="cost" type="number" min="0" step="0.01" value="30"></label>
+        <label>Embalagem (R$)<input id="packaging" type="number" min="0" step="0.01" value="2"></label>
+        <label>Frete pago por você (R$)<input id="shipping" type="number" min="0" step="0.01" value="0"></label>
+        <label>Taxa percentual (%)<input id="feePercent" type="number" min="0" max="99.99" step="0.01" value="15"></label>
+        <label>Taxa fixa (R$)<input id="fixedFee" type="number" min="0" step="0.01" value="4"></label>
+        <label>Preço de venda (R$)<input id="salePrice" type="number" min="0.01" step="0.01" value="60"></label>
+      </div>
+      <div class="actions"><button id="calculate" class="button primary">CALCULAR RESULTADO <span>↗</span></button><button id="reset" class="button secondary">Restaurar exemplo</button></div>
+      <div id="error" class="error" role="alert" aria-live="polite"></div>
+      <div class="results" id="results" aria-live="polite">
+        <div class="metric"><span>Custos do produto</span><strong id="costTotal">R$ 32,00</strong></div>
+        <div class="metric"><span>Taxas estimadas</span><strong id="feesTotal">R$ 13,00</strong></div>
+        <div class="metric featured"><span>Lucro estimado</span><strong id="profit">R$ 15,00</strong><small id="margin">Margem: 25,0%</small></div>
+        <div class="metric"><span>Preço de equilíbrio</span><strong id="breakEven">R$ 42,35</strong><small>Preço aproximado para não ter prejuízo</small></div>
+      </div>
+      <div class="notice">Estimativa: não inclui impostos, anúncios, devoluções, perdas ou outros custos que você não informou. Confira as taxas atuais da plataforma antes de definir seu preço.</div>
+      <div class="actions">
+        <button id="save" class="button secondary">＋ Salvar no histórico</button>
+        <button id="exportPdf" class="button secondary">⇩ Exportar relatório em PDF</button>
+      </div>
+    </section>
+
+    <div class="two-col">
+      <section class="panel">
+        <div class="section-head"><div><div class="eyebrow">02 / SIMULAÇÃO</div><h2>Simulador de descontos</h2></div></div>
+        <p class="helper">Veja quanto sobra se você oferecer um desconto ao cliente.</p>
+        <label>Desconto oferecido (%)<input id="discount" type="number" min="0" max="99.99" step="0.01" value="10"></label>
+        <button id="simulate" class="button primary full">SIMULAR DESCONTO</button>
+        <div class="mini-result" id="discountResult">Novo preço: <strong>R$ 54,00</strong><br>Lucro estimado: <strong>R$ 9,90</strong></div>
+      </section>
+      <section class="panel">
+        <div class="section-head"><div><div class="eyebrow">03 / COMPARAÇÃO</div><h2>Comparador de preços</h2></div></div>
+        <p class="helper">Compare dois preços de venda mantendo os mesmos custos e taxas.</p>
+        <div class="form-grid compact">
+          <label>Preço alternativo 1 (R$)<input id="priceA" type="number" min="0.01" step="0.01" value="55"></label>
+          <label>Preço alternativo 2 (R$)<input id="priceB" type="number" min="0.01" step="0.01" value="65"></label>
+        </div>
+        <button id="compare" class="button primary full">COMPARAR PREÇOS</button>
+        <div class="mini-result" id="compareResult">Informe os preços e compare os lucros.</div>
+      </section>
+    </div>
+
+    <section class="panel">
+      <div class="section-head"><div><div class="eyebrow">04 / ACOMPANHAMENTO</div><h2>Histórico de cálculos</h2></div><button id="clearHistory" class="text-button">Limpar histórico</button></div>
+      <p class="helper">Os registros ficam salvos neste navegador e neste dispositivo.</p>
+      <div id="history" class="history"><p class="empty">Seus cálculos salvos aparecerão aqui.</p></div>
+    </section>
+    <section id="pdfReport" aria-hidden="true"></section>
+    <footer><span class="brand-footer">NEXORA PRICE</span><span>IDEIAS QUE VIRAM POSSIBILIDADES.</span><small>Ferramenta de estimativa. Confira sempre os valores e as regras da plataforma utilizada.</small></footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
