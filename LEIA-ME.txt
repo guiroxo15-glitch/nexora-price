@@ -1,0 +1,22 @@
+NEXORA PRICE — PACOTE PROFISSIONAL 2.0
+
+COMO ABRIR
+1. Extraia todos os arquivos para uma pasta.
+2. Dê dois cliques em index.html.
+3. O sistema funciona localmente no navegador, sem cadastro.
+
+RECURSOS
+- Calculadora de custos, taxas, lucro, margem e preço de equilíbrio.
+- Simulador de desconto.
+- Comparador de dois preços.
+- Histórico salvo no navegador (localStorage).
+- Layout adaptável para celular e computador.
+- Validação de campos e aviso de lucro negativo.
+
+IMPORTANTE
+Os resultados são estimativas. Não incluem impostos, anúncios, devoluções,
+perdas ou custos não informados. As taxas de marketplaces podem mudar;
+confira sempre as condições atuais da plataforma e preencha os campos
+com os valores corretos. O histórico fica apenas neste navegador/dispositivo.
+
+Antes de substituir uma versão anterior, faça uma cópia de segurança da pasta.
